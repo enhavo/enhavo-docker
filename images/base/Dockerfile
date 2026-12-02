@@ -25,6 +25,7 @@ RUN mkdir /etc/ssh/key && \
     apt-get -y install unzip && \
     apt-get -y install rsync && \
     corepack enable && \
+    mkdir -p $COREPACK_HOME && \
     chmod -R a+rwX $COREPACK_HOME && \
     printf 'COREPACK_HOME=%s\nCOREPACK_ENABLE_DOWNLOAD_PROMPT=0\n' "$COREPACK_HOME" >> /etc/environment && \
     npm install -g svgo && \

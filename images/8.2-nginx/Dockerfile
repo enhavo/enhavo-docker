@@ -2,7 +2,8 @@ FROM enhavo/enhavo-app:8.2-fpm-latest
 
 CMD ["/sbin/my_init"]
 
-RUN apt-get -y install nginx && \
+RUN apt-get -y update && \
+    apt-get -y install nginx && \
     rm -r -f /var/www/html && \
     mkdir -p /var/www/current/public
 
