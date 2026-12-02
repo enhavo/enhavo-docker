@@ -13,6 +13,13 @@ this images without additional config.
 
 Read more [documentation](./images/enhavo-app/usage.md) for usage
 
+Release overview:
+
+| Release | Ubuntu | Node.js |
+|---------|--------|---------|
+| `0.12`  | 26.04  | 24      |
+| `0.11`  | 22.04  | 20      |
+
 Available versions:
 
 
